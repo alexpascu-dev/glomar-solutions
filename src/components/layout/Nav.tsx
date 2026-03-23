@@ -50,7 +50,16 @@ export function Nav({ onMenuOpen }: NavProps) {
     >
       <div className="container-g h-full flex items-center justify-between">
         {/* Logo */}
-        <Link href={`/${locale}/`} className="flex-shrink-0">
+        <Link
+          href={`/${locale}/`}
+          className="flex-shrink-0"
+          onClick={(e) => {
+            if (pathname === `/${locale}` || pathname === `/${locale}/`) {
+              e.preventDefault();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+          }}
+        >
           <Image
             src="/brand_assets/glomar.png"
             alt="Glomar Solutions"

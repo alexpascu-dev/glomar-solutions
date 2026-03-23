@@ -205,6 +205,9 @@
     "s11Title": "11. Contact",
     "s11Body": "office@glomarsolutions.ro\n+40 724 237 929"
   },
+  "common": {
+    "scrollToTop": "Înapoi sus"
+  },
   "cookie": {
     "meta": {
       "title": "Politica de Cookie-uri — Glomar Solutions",

@@ -20,8 +20,8 @@
     "label": "About us",
     "headingA": "We make the world more ",
     "headingB": "beautiful.",
-    "para1": "Glomar Solutions specializes in residential and commercial construction, HVAC systems, and complete installations. We build modern communities in sought-after locations, integrating contemporary architectural design with the highest technical standards.",
-    "para2": "With a team of specialists with over a decade of experience, we manage every project from foundation to finishes with the same attention to detail. Each project is a testament to our commitment to quality, transparency, and respected deadlines."
+    "para1": "We develop complete residential and commercial projects, from construction to HVAC systems.",
+    "para2": "We build modern, durable spaces with attention to detail and high quality standards."
   },
   "servicii": {
     "label": "Services",
@@ -204,6 +204,9 @@
     "s10Body": "Detailed information about the cookies used on this website is available in the Cookie Policy.",
     "s11Title": "11. Contact",
     "s11Body": "office@glomarsolutions.ro\n+40 724 237 929"
+  },
+  "common": {
+    "scrollToTop": "Back to top"
   },
   "cookie": {
     "meta": {
