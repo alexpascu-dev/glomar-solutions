@@ -110,13 +110,12 @@ export function ProjectsSlider({ slides }: ProjectsSliderProps) {
     dragged.current = false;
     dragStart.current = e.clientX;
     setNoTransition(true);
-    (e.currentTarget as HTMLDivElement).setPointerCapture(e.pointerId);
   }
 
   function onPointerMove(e: React.PointerEvent<HTMLDivElement>) {
     if (!isDragging.current || dragStart.current === null) return;
     const delta = e.clientX - dragStart.current;
-    if (Math.abs(delta) > 5) dragged.current = true;
+    if (Math.abs(delta) > 8) dragged.current = true;
     setDragOffset(delta);
   }
 
